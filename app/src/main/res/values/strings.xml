@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SahanaPrabhakarDemo</string>
+    <string name="net_qty">NET QTY: </string>
+    <string name="ltp">LTP: </string>
+    <string name="pnl"><![CDATA["P&L: "]]></string>
+    <string name="current_value">Current value*</string>
+    <string name="total_investment">Total investment*</string>
+    <string name="todays_pnl"><![CDATA[Today\'s Profit & Loss*]]></string>
+    <string name="profit_and_loss"><![CDATA[Profit & Loss*]]></string>
+    <string name="offline">You are Offline. Please come online and refresh!</string>
+    <string name="refresh">REFRESH</string>
+</resources>
